@@ -1,6 +1,0 @@
-id=callwave
-name=CallWave - Privileged Call Audio Player
-version=0.1.0
-versionCode=1
-author=OpenAI
-description=Experimental system app packaging for rooted Android telephony audio routing
